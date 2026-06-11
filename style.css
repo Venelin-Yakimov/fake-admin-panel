@@ -1,32 +1,65 @@
+@import url('https://googleapis.com');
+
 body {
-    font-family: Arial, sans-serif;
+    background-color: #000000;
+    color: #00FF00;
+    font-family: 'Share Tech Mono', monospace;
     display: flex;
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background-color: #f0f0f0;
+    margin: 0;
+    overflow: hidden;
 }
 .login-container {
-    background: white;
-    padding: 20px;
-    border-radius: 5px;
-    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    border: 2px solid #00FF00;
+    padding: 30px;
+    background-color: rgba(0, 20, 0, 0.85);
+    box-shadow: 0 0 20px #00FF00;
     text-align: center;
+    width: 300px;
 }
 input {
     display: block;
-    margin: 10px auto;
-    padding: 8px;
-    width: 200px;
+    margin: 15px auto;
+    padding: 10px;
+    width: 80%;
+    background-color: #000;
+    border: 1px solid #00FF00;
+    color: #00FF00;
+    font-family: 'Share Tech Mono', monospace;
+    outline: none;
+}
+input:focus {
+    box-shadow: 0 0 10px #00FF00;
 }
 button {
-    padding: 8px 15px;
+    padding: 10px 20px;
+    background-color: #00FF00;
+    color: #000;
+    border: none;
+    font-family: 'Share Tech Mono', monospace;
+    font-weight: bold;
     cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    background-color: #000;
+    color: #00FF00;
+    border: 1px solid #00FF00;
+    box-shadow: 0 0 15px #00FF00;
+}
+button:disabled {
+    background-color: #333;
+    color: #555;
+    border: 1px solid #555;
+    cursor: not-allowed;
+    box-shadow: none;
 }
 #resultMessage {
-    margin-top: 15px;
-    font-weight: bold;
+    margin-top: 20px;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
 }
-/* Level 1: Цветове */
-.success { color: green; }
-.error { color: red; }
+.success { color: #00FF00; text-shadow: 0 0 10px #00FF00; }
+.error { color: #FF0000; text-shadow: 0 0 10px #FF0000; }
