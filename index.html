@@ -7,11 +7,13 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div id="ip-display">TARGET IP: Loading...</div>
     <div class="login-container">
-        <h2>Admin Login</h2>
-        <input type="text" id="username" placeholder="Username">
-        <input type="password" id="password" placeholder="Password">
-        <button id="loginBtn">Login</button>
+        <h2 class="glitch" data-text="SYSTEM LOGIN">SYSTEM LOGIN</h2>
+        <input type="text" id="username" placeholder="USERNAME" autocomplete="off">
+        <input type="password" id="password" placeholder="PASSWORD">
+        <div id="caps-warning" style="color: #ffaa00; font-size: 0.8rem; margin-bottom: 10px; display: none;">⚠️ CAPS LOCK IS ON</div>
+        <button id="loginBtn">INITIALIZE LOGIN</button>
         <div id="resultMessage"></div>
     </div>
     <script src="script.js"></script>

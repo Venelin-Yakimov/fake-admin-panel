@@ -63,3 +63,24 @@ button:disabled {
 }
 .success { color: #00FF00; text-shadow: 0 0 10px #00FF00; }
 .error { color: #FF0000; text-shadow: 0 0 10px #FF0000; }
+/* Елемент за IP */
+#ip-display {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 0.9rem;
+    color: rgba(0, 255, 0, 0.7);
+}
+
+/* Level 5: Glitch Ефект за заглавието */
+.glitch {
+    position: relative;
+    animation: glitch 1s linear infinite;
+}
+@keyframes glitch {
+    0% { text-shadow: 2px -2px red, -2px 2px blue; }
+    25% { text-shadow: -2px 2px red, 2px -2px blue; }
+    50% { text-shadow: 2px 2px red, -2px -2px blue; }
+    75% { text-shadow: -2px -2px red, 2px 2px blue; }
+    100% { text-shadow: 2px -2px red, -2px 2px blue; }
+}
